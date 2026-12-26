@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="168" viewBox="0 0 420 168" role="img" aria-label="Adnan Dal GitHub Overview">
+  <rect x="0.5" y="0.5" width="419" height="167" rx="12" fill="#09090B" stroke="#27272A"/>
+  <text x="24" y="34" fill="#F4F4F5" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14" font-weight="600">GitHub Snapshot</text>
+  <text x="396" y="34" text-anchor="end" fill="#71717A" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">SEP–DEC 2026</text>
+  <line x1="24" y1="48" x2="396" y2="48" stroke="#18181B"/>
+
+  <!-- Metric 1 -->
+  <text x="24" y="84" fill="#F4F4F5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="26" font-weight="700">20</text>
+  <text x="24" y="102" fill="#71717A" font-family="ui-monospace, monospace" font-size="10">ORIGINAL REPOS</text>
+
+  <!-- Metric 2 -->
+  <text x="156" y="84" fill="#F4F4F5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="26" font-weight="700">69</text>
+  <text x="156" y="102" fill="#71717A" font-family="ui-monospace, monospace" font-size="10">CONTRIBUTIONS</text>
+
+  <!-- Metric 3 -->
+  <text x="288" y="84" fill="#7DD3FC" font-family="ui-sans-serif, system-ui, sans-serif" font-size="26" font-weight="700">4</text>
+  <text x="288" y="102" fill="#71717A" font-family="ui-monospace, monospace" font-size="10">MYSQL SCHEMAS</text>
+
+  <line x1="24" y1="120" x2="396" y2="120" stroke="#18181B"/>
+  <circle cx="30" cy="142" r="3.5" fill="#34D399"/>
+  <text x="42" y="146" fill="#A1A1AA" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">Active focus: Applied ML, Scikit-learn &amp; portfolio polish</text>
+</svg>

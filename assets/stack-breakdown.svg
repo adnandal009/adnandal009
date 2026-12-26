@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="168" viewBox="0 0 420 168" role="img" aria-label="Core Project Breakdown by Focus Area">
+  <rect x="0.5" y="0.5" width="419" height="167" rx="12" fill="#09090B" stroke="#27272A"/>
+  <text x="24" y="34" fill="#F4F4F5" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif" font-size="14" font-weight="600">Core Project Focus</text>
+  <text x="396" y="34" text-anchor="end" fill="#71717A" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">16 DATA &amp; CS REPOS</text>
+  <line x1="24" y1="48" x2="396" y2="48" stroke="#18181B"/>
+
+  <!-- Stacked proportional bar (width 372) -->
+  <rect x="24" y="64" width="232.5" height="10" rx="5" fill="#E4E4E7"/>
+  <rect x="260.5" y="64" width="91" height="10" rx="5" fill="#7DD3FC"/>
+  <rect x="355.5" y="64" width="40.5" height="10" rx="5" fill="#52525B"/>
+
+  <!-- Legend Row 1 -->
+  <rect x="24" y="94" width="8" height="8" rx="2" fill="#E4E4E7"/>
+  <text x="40" y="102" fill="#D4D4D8" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">Python &amp; Analytics</text>
+  <text x="396" y="102" text-anchor="end" fill="#71717A" font-family="ui-monospace, monospace" font-size="11">10 repos · 62.5%</text>
+
+  <!-- Legend Row 2 -->
+  <rect x="24" y="118" width="8" height="8" rx="2" fill="#7DD3FC"/>
+  <text x="40" y="126" fill="#D4D4D8" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">MySQL 8 / Relational SQL</text>
+  <text x="396" y="126" text-anchor="end" fill="#71717A" font-family="ui-monospace, monospace" font-size="11">4 repos · 25.0%</text>
+
+  <!-- Legend Row 3 -->
+  <rect x="24" y="142" width="8" height="8" rx="2" fill="#52525B"/>
+  <text x="40" y="150" fill="#D4D4D8" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5">Jupyter EDA Notebooks</text>
+  <text x="396" y="150" text-anchor="end" fill="#71717A" font-family="ui-monospace, monospace" font-size="11">2 repos · 12.5%</text>
+</svg>
